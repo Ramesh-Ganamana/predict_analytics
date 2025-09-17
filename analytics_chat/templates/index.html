@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>AI Analytics Chat</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <h1 class="header">AI Analytics Chat</h1>
+
+    <div class="file-list">
+        <h3>Available Files</h3>
+        <ul>
+            {% for file in files %}
+            <li>{{ file }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="chat-container" id="chat"></div>
+
+    <input type="text" id="question" placeholder="Ask about your data...">
+    <button onclick="sendQuestion()">Send</button>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

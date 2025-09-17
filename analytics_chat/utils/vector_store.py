@@ -1,0 +1,1 @@
+# Placeholder for future implementation if vector embeddings or FAISS is needed
